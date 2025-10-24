@@ -2,5 +2,5 @@ Aqui é possível encontrar todas as versões dos manuais de integração de dad
 
 **Integrações**
 
-- [Hospitais e Consultórios](Hospitais e Consultórios)
+- [Hospitais e Consultórios](url)
 - Exames
